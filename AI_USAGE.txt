@@ -1,0 +1,19 @@
+YAPAY ZEKA ARAÇLARININ KULLANIMI
+
+Bu projede yapay zeka araçları geliştirme sürecini hızlandırmak ve kod kalitesini artırmak için kullanılmıştır.
+
+1. ChatGPT Kullanımı:
+- FastAPI backend yapısının oluşturulması
+- React frontend tasarımının geliştirilmesi
+- API bağlantılarının kurulması
+- Hataların çözülmesi
+- Proje mimarisinin planlanması
+
+2. GitHub Copilot Kullanımı:
+- Kod yazımında otomatik tamamlamalar
+- Fonksiyon önerileri
+- React component yapılarının hızlandırılması
+
+3. Kullanım Amacı:
+Yapay zeka, kodu tamamen yazmak için değil,
+geliştirme sürecini hızlandırmak ve öğrenme desteği sağlamak için kullanılmıştır.
